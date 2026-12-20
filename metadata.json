@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Étudiant",
+  "description": "Bureau virtuel et tableau de bord moderne pour étudiants (lycée et université) avec authentification Google, sauvegarde Firestore, assistant IA Gemini, navigateur intégré, notes, devoirs, calculatrice scientifique et Pomodoro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
